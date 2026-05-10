@@ -1,0 +1,13 @@
+{
+  "name": "test-node-project",
+  "version": "1.0.0",
+  "description": "Minimal Node project for analyzer dynamic testing",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo build ok",
+    "test": "node --test test.js"
+  },
+  "dependencies": {
+    "ms": "^2.1.3"
+  }
+}
